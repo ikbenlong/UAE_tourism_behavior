@@ -1,0 +1,19 @@
+# Core data analysis
+pandas==2.2.3
+numpy==1.26.4
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Statistical analysis
+scipy==1.14.1
+statsmodels==0.14.3
+
+# Jupyter notebook environment
+jupyter==1.1.1
+ipykernel==6.29.5
+
+# Optional (for future improvements)
+plotly==5.24.0
+notebook==7.2.2
